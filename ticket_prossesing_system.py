@@ -13,6 +13,7 @@ Ticket Processing System using Producer-Consumer pattern with two processes:
 Logging and exception handling are added throughout.
 """
 
+
 import logging
 import time
 import random
